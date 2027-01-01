@@ -1,0 +1,1 @@
+Install ombra - Open-source (AGPL-3.0) stealth Chromium with C++ source-level patches, native humanized input, and Playwright/Puppeteer SDKs.
